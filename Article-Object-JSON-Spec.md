@@ -1,4 +1,4 @@
-```
+
 This file specifies what posts look like:
 
 # This is not proper JSON, set editor to Spaces - 4 when editing this
@@ -23,6 +23,7 @@ This file specifies what posts look like:
 # Example:
 # GET http://service/author/posts?page=4&size=50
 # GET http://service/author/posts?page=4
+```
 {
 	"query": "posts",
 	# GET to http://service/posts
@@ -119,12 +120,13 @@ This file specifies what posts look like:
 		}
 	]
 }
-
+```
 
 # Example
 # http://service/posts/{post_id}/comments access to the comments in a post
 # http://service/posts/{post_id}/comments?page=4
 # http://service/posts/{post_id}/comments?page=4&size=40
+```
 {
 	"query": "comments",
         # comments about the post
@@ -148,9 +150,11 @@ This file specifies what posts look like:
                 "id":"5471fe89-7697-4625-a06e-b3ad18577b72"
         }]
 }
+```
 
 # JSON post body of what you post to a posts' comemnts
 # POST to http://service/posts/{POST_ID}/comments
+```
 {
 	"query": "addComment",
 	"post":"http://whereitcamefrom.com/posts/zzzzz",
@@ -173,26 +177,31 @@ This file specifies what posts look like:
 	   "id":"de305d54-75b4-431b-adb2-eb6b9e546013"
 	}
 }
+```
 # Responds with
 # 200 OK
+```
 {
 	"query": "addComment",
         "success":true,
         "message":"Comment Added"
 }
+```
 # or if they don't have the visibility
 # 403 Forbidden
+```
 {
 	"query": "addComment",
         "success":false,
         "message":"Comment not allowed"
 }
-
+```
 
 
 # a reponse if friends or not
 # ask a service GET http://service/author/<authorid>/friends/
 responds with:
+```
 {
 	"query":"friends",
 	# Array of Author UUIDs
@@ -201,6 +210,7 @@ responds with:
 		"http://host2/author/ae345d54-75b4-431b-adb2-fb6b9e547891"
 	]
 }
+```
 
 # Ask if 2 authors are friends
 # GET http://service/author/<authorid>/friends/<authorid2>
@@ -210,6 +220,7 @@ responds with:
 # where authorid2 =
 # GET http://service/author/de305d54-75b4-431b-adb2-eb6b9e546013/friends/127.0.0.1%3A5454/author/ae345d54-75b4-431b-adb2-fb6b9e547891
 # responds with:
+```
 {	"query":"friends",
         # Array of Author UUIDs
         "authors":[
@@ -219,9 +230,11 @@ responds with:
         # boolean true or false
         "friends": true
 }
+```
 
 # ask a service if anyone in the list is a friend
 # POST to http://service/author/<authorid>/friends
+```
 {
 	"query":"friends",
 	"author":"<authorid>",
@@ -234,8 +247,10 @@ responds with:
 		"..."
   	]
 }
+```
 
 # reponds with
+```
 {
 	"query":"friends",
  	"author":"<authorid>", # where <authorid> is the full URL of the author in question
@@ -246,6 +261,7 @@ responds with:
 		"..."
   	]
 }
+```
 
 # This is needed for FOAF calls, it asks the other server to decide to send us a
 # post or not based on friends.
@@ -257,6 +273,7 @@ responds with:
 # Then it will go to at least 1 of these friend's servers and verify that they are friends of Greg
 # once it is verified via the 3 hosts that Greg is a friend, then greg will get the data for lara's post
 # POST to http://service/posts/{POST_ID} , sending the body
+```
 {
 	"query":"getPost",
 	"postid":"{POST_ID}",
@@ -277,11 +294,12 @@ responds with:
 		"http://127.0.0.1:5454/author/11c3783f15f7ade03430303573098f0d4d20797b",
 	]
 }
+```
 # then this returns with the generic GET http://service/posts/{POST_ID}
 
 
 # to make a friend request, POST to http://service/friendrequest
-
+```
 {
 	"query":"friendrequest",
 	"author": {
@@ -298,6 +316,7 @@ responds with:
 
 	}
 }
+```
 
 # to unfriend simply do it locally
 
@@ -306,6 +325,7 @@ responds with:
 # Enables viewing of foreign author's profiles
 #
 # Response
+```
 {
   "id":"http://service/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
   "host":"http://127.0.0.1:5454/",
