@@ -14,7 +14,7 @@ $ git checkout -b feature/add-post-model
 # git add <...filenames...>
 # git commit -m 'someting meanningful'
 
-# Before you push your new local branch and create a PR
+# Before you push your new local branch and create a Pull Request (PR)
 # You have to make sure there is no conflict with master
 $ git fetch # This will fetch the change from remote without merging them
 $ git rebase master
@@ -27,4 +27,6 @@ $ git push origin feature/add-post-model
 # If you have published your branch prior to the rebase, also there was a conflict
 # you need to do a `force push`
 $ git push origin feature/add-post-model --force
+
+## Then go Github and create a new PR
 ```
