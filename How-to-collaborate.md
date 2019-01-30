@@ -11,8 +11,8 @@ $ git checkout -b feature/add-post-model
 
 # Let's say your change is working and has been tested (maybe)
 # Stash those files and commit your change
-# git add <...filenames...>
-# git commit -m 'someting meanningful'
+$ git add <...filenames...>
+$ git commit -m 'someting meanningful'
 
 # Before you push your new local branch and create a Pull Request (PR)
 # You have to make sure there is no conflict with master
