@@ -7,7 +7,7 @@ $ git pull
 # Check out to a new feature branch, let's name it 'feature/add-post-model' or whatever make sense to you
 $ git checkout -b feature/add-post-model
 
-# Then do you things, get the feature done.
+# Then do your things...
 
 # Let's say your change is working and has been tested (maybe)
 # Stash those files and commit your change
