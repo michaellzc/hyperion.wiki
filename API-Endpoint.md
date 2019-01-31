@@ -1,6 +1,10 @@
 ## Root endpoint
 
-`https://subtleasiantraits.io/api`
+`https://cmput404.heroku.com`
+
+OR
+
+`https://cmput404-front.heroku.com/api`
 
 ## Authentication
 
