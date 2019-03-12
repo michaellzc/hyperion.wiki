@@ -1,3 +1,10 @@
+## Guideline
+
+- Always keep your `feature` branch up to date with `master`. Rebase is your friend.
+- It is your responsibility to update your feature status to teammates.
+
+## Workflow
+
 You are about to work on a new feature, let's say, creating a new `Post` model.
 
 ```sh
