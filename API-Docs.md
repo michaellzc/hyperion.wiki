@@ -10,4 +10,4 @@ Basic authentication
 
 https://www.notion.so/Project-API-ba98feba46c94104aba693a72575fc82
 
-https://gist.github.com/ExiaSR/0e8f15923a3e39d66b896bfbd0641c94
+https://gist.github.com/ExiaSR/0e8f15923a3e39d66b896bfbd0641c94 (Preview only)
