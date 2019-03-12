@@ -1,14 +1,10 @@
 ## Root endpoint
 
-`https://cmput404.heroku.com`
-
-OR
-
 `https://cmput404-front.heroku.com/api`
 
 ## Authentication
 
-Basic auth
+Basic authentication
 
 ## Documentation
 
