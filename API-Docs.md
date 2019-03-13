@@ -2,11 +2,12 @@
 
 ### Frontend
 
-`https://cmput404-front.heroku.com`
+[`https://cmput404-front.herokuapp.com/`](https://cmput404-front.herokuapp.com/)
 
 
 ### Backend API
-`https://cmput404-front.heroku.com/api`
+
+[`https://cmput404-front.herokuapp.com/api`](https://cmput404-front.herokuapp.com/api)
 
 ## Authentication
 
