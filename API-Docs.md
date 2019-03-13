@@ -1,5 +1,11 @@
-## Root endpoint
+## URL
 
+### Frontend
+
+`https://cmput404-front.heroku.com`
+
+
+### Backend API
 `https://cmput404-front.heroku.com/api`
 
 ## Authentication
