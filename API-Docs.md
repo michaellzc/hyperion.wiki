@@ -47,7 +47,7 @@ https://www.notion.so/michaellinlzc/404-Server-Buddy-ac4150ab611c45c3a9d7841ad80
 ### How to revoke access of foreign servers?
 
 For example:
-Go to `https://cmput404.herokuapp.com/admin/auth/user/35/change/`, remove check of `Active`.
+Go to `https://cmput404.herokuapp.com/admin/auth/user/35/change/`, remove check of `Active`. Or just delete the user for good.
 
 username: admin
 password: K6v7g6B56NX2FxaP3yrM
