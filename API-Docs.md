@@ -25,7 +25,7 @@ https://www.notion.so/michaellinlzc/404-Server-Buddy-ac4150ab611c45c3a9d7841ad80
 
 ## Testing Instruction
 
-### FOAF Testing Instruction
+### Test FOAF
 1. Michael (Test) and Michael are friend
 1. Michael (Staging) and Michael are also friend
 1. Therefore, Michael (Test) and Michael (Staging) should see each other FOAF posts.
@@ -44,3 +44,10 @@ https://www.notion.so/michaellinlzc/404-Server-Buddy-ac4150ab611c45c3a9d7841ad80
 1. Go to upper-right corner, click Profile. The unlisted post will show up. However, if the user seeing the page is not the author himself/herself, unlisted post will not be shown.
 1. Example: https://cmput404-front.herokuapp.com/posts/167
 
+### How to revoke access of foreign servers?
+
+For example:
+Go to `https://cmput404.herokuapp.com/admin/auth/user/35/change/`, remove check of `Active`.
+
+username: admin
+password: K6v7g6B56NX2FxaP3yrM
