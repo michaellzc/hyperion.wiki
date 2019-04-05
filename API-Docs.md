@@ -22,3 +22,25 @@ https://gist.github.com/ExiaSR/0e8f15923a3e39d66b896bfbd0641c94 (Preview only)
 ## Cross-server Documentation
 
 https://www.notion.so/michaellinlzc/404-Server-Buddy-ac4150ab611c45c3a9d7841ad8023fbf
+
+## Testing Instruction
+
+### FOAF Testing Instruction
+1. Michael (Test) and Michael are friend
+1. Michael (Staging) and Michael are also friend
+1. Therefore, Michael (Test) and Michael (Staging) should see each other FOAF posts.
+
+#### Links
+- Production Server - https://cmput404-front.herokuapp.com
+- Staging Server - https://cmput404-front-staging.herokuapp.com
+- Test Server - https://cmput404-front-test.herokuapp.com
+#### Credential
+- username: michael
+- password: michael19961206
+
+### Test unlisted post
+1. Create a unlisted post, any visibility setting is fine.
+1. Wait till the background refresh is done, or force refresh. The post will not show up in the stream.
+1. Go to upper-right corner, click Profile. The unlisted post will show up. However, if the user seeing the page is not the author himself/herself, unlisted post will not be shown.
+1. Example: https://cmput404-front.herokuapp.com/posts/167
+
