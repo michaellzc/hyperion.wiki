@@ -51,3 +51,9 @@ Go to `https://cmput404.herokuapp.com/admin/auth/user/35/change/`, remove check 
 
 username: admin
 password: K6v7g6B56NX2FxaP3yrM
+
+### Test private post sharing
+1. Create a new post, select PRIVATE
+1. Select user from the `Share with` drop down list
+1. Done
+1. Example, https://cmput404-front.herokuapp.com/posts/172
